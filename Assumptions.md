@@ -1,4 +1,4 @@
 Data is organized into Groups.
 * Tabs
-** Tab Bar
-** Tab
+  * Tab Bar
+  * Tab
